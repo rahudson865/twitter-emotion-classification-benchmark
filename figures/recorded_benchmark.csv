@@ -1,0 +1,8 @@
+method,macro_f1,weighted_f1,accuracy,evaluation_notes
+Task-specific DistilRoBERTa,0.699,0.807,,possible dataset overlap
+Embedding + logistic regression,0.563,0.664,0.676,trained on official train split
+Balanced embedding + logistic regression,0.559,0.634,0.617,trained on official train split
+Description similarity (zero-shot),0.401,0.484,0.471,no supervised fitting in this experiment
+Class centroid similarity,0.466,0.537,0.518,trained on official train split
+FLAN-T5 small,0.467,0.551,0.536,prompted without labeled fitting
+FLAN-T5 large,0.59,0.623,0.611,prompted without labeled fitting

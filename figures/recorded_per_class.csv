@@ -1,0 +1,37 @@
+method,emotion,precision,recall,f1,support
+Embedding + logistic regression,sadness,0.695,0.766,0.729,581
+Embedding + logistic regression,joy,0.701,0.806,0.750,695
+Embedding + logistic regression,love,0.510,0.321,0.394,159
+Embedding + logistic regression,anger,0.643,0.531,0.582,275
+Embedding + logistic regression,fear,0.649,0.612,0.630,224
+Embedding + logistic regression,surprise,0.565,0.197,0.292,66
+Balanced embedding + logistic regression,sadness,0.776,0.639,0.701,581
+Balanced embedding + logistic regression,joy,0.807,0.584,0.678,695
+Balanced embedding + logistic regression,love,0.322,0.572,0.412,159
+Balanced embedding + logistic regression,anger,0.556,0.633,0.592,275
+Balanced embedding + logistic regression,fear,0.557,0.679,0.612,224
+Balanced embedding + logistic regression,surprise,0.260,0.591,0.361,66
+Description similarity (zero-shot),sadness,0.614,0.398,0.483,581
+Description similarity (zero-shot),joy,0.605,0.584,0.594,695
+Description similarity (zero-shot),love,0.219,0.289,0.249,159
+Description similarity (zero-shot),anger,0.520,0.378,0.438,275
+Description similarity (zero-shot),fear,0.367,0.585,0.451,224
+Description similarity (zero-shot),surprise,0.129,0.364,0.190,66
+Class centroid similarity,sadness,0.650,0.523,0.580,581
+Class centroid similarity,joy,0.730,0.514,0.603,695
+Class centroid similarity,love,0.269,0.491,0.347,159
+Class centroid similarity,anger,0.461,0.498,0.479,275
+Class centroid similarity,fear,0.458,0.567,0.507,224
+Class centroid similarity,surprise,0.190,0.515,0.278,66
+FLAN-T5 small,sadness,0.576,0.699,0.631,581
+FLAN-T5 small,joy,0.782,0.521,0.625,695
+FLAN-T5 small,love,0.258,0.522,0.345,159
+FLAN-T5 small,anger,0.535,0.385,0.448,275
+FLAN-T5 small,fear,0.700,0.344,0.461,224
+FLAN-T5 small,surprise,0.193,0.591,0.291,66
+FLAN-T5 large,sadness,0.804,0.585,0.677,581
+FLAN-T5 large,joy,0.852,0.498,0.629,695
+FLAN-T5 large,love,0.329,0.761,0.459,159
+FLAN-T5 large,anger,0.534,0.749,0.623,275
+FLAN-T5 large,fear,0.556,0.670,0.607,224
+FLAN-T5 large,surprise,0.395,0.879,0.545,66
